@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="style.css">
+
+<div class="game-container">
+
+    <h1>🎮 Fermi Pico Bagel</h1>
+
+    <p class="subtitle">
+        Crack the secret 3-digit code
+    </p>
+
+    <input
+        id="guessInput"
+        type="text"
+        maxlength="3"
+        placeholder="123"
+    >
+
+    <button onclick="checkGuess()">
+        Guess
+    </button>
+
+    <button onclick="location.reload()">
+        🔄 New Game
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
